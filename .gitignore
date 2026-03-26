@@ -1,0 +1,36 @@
+# Terraform state files
+*.tfstate
+*.tfstate.*
+vers*
+
+# Crash logs
+crash.log
+
+
+# Override files
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+
+# Terraform plan output
+*.tfplan
+
+# Local Terraform directories
+.terraform/
+
+
+
+# CLI configuration files
+.terraformrc
+terraform.rc
+
+# SSH keys (VERY IMPORTANT)
+*.pem
+*.key
+id_rsa
+id_rsa.pub
+
+# OS file
+.DS_Store
+Thumbs.db
